@@ -1,0 +1,491 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    font-family: "Montserrat Alternates", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu{
+    height: 100%;
+    width: 90px;
+    position: fixed;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 20px;
+    z-index: 100;
+}
+.menu a{
+    margin-bottom: 20px;
+}
+.menu a:hover{
+    animation: shake 1s 1;
+}
+.menu-social{
+    width: 60px;
+    position: fixed;
+    right: 0;
+    background-color: black;
+    bottom: 0;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    z-index: 10;
+}
+@keyframes shake{
+    0%{
+        transform: rotate(0deg);
+    }
+    30%{
+        transform: rotate(15deg);
+    }
+    65%{
+        transform: rotate(-15deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+/* шапка */
+.header{
+    display: flex;
+    height: 100vh;
+}
+.header-left, .header-right{
+    width: 50%;
+    display: flex;
+}
+.block{
+    width: 50%;
+    height: 50%;
+}
+.header-left{
+    flex-wrap: wrap;
+}
+.darkblue{
+    background-color: #23536d;
+}
+.pink{
+    background-color: #fe6969;
+}
+.yellow{
+    background-color: #fee39c;
+}
+.lightblue{
+    background-color: #67c4e1;
+    border-bottom-right-radius: 50%;
+}
+.art{
+    font-weight: 300;  
+    display: block;
+}
+h1{
+    font-size: 150px;
+    text-align: right;
+}
+.header-right{
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.header-buttons{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+.header-buttons p{
+    background-color: #efefef;
+    padding: 5px;
+    border-radius: 15px;
+    width: 48%;
+    flex-grow: 1;
+    text-align: center;
+    font-weight: bold;
+
+}
+.about{
+    height: 100vh;
+    background-color: #fe6969;
+    position: relative;
+}
+.about-bg, .about-content{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding-left: 100px;
+    display: flex;
+}
+.bg-title{
+    font-size: 130px;
+    opacity: 0.2;
+}
+.content-left{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.content-left h3{
+    font-size: 32px;
+}
+.content-right{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-around;
+    flex-grow: 1;
+}
+.box1{
+    background-color: #547bc6;
+    width: 200px;
+    height: 200px;
+    align-self: flex-end;
+}
+.box2{
+    background-color: #3992b9;
+    width: 150px;
+    height: 150px;
+    align-self: center;
+}
+.box3{
+    background-color: #e26fc2;
+    width: 250px;
+    height: 170px;
+}
+.box{
+    border-radius: 0 20px;
+    box-shadow: 7px 7px black;
+    
+}
+
+
+/* как работает flex-grow */
+/* .item1{
+    background-color: #23536d;
+    width: 200px;
+    flex-grow: 1;
+}
+.item2{
+    background-color: #fe6969;
+    width: 200px;
+    flex-grow: 3;
+}
+.item3{
+    background-color: aquamarine;
+    width: 200px;
+    flex-grow: 1;
+} */
+/* как работает flex-shrink */ 
+.item1{
+    background-color: #23536d;
+    width: 200px;
+    flex-shrink: 1;
+}
+.item2{
+    background-color: #fe6969;
+    width: 200px;
+    flex-shrink: 2;
+}
+.item3{
+    background-color: aquamarine;
+    width: 200px;
+    flex-shrink: 3;
+}
+.test{
+    width: 500px;
+    height: 200px;
+    margin-left: 200px;
+    display: flex;
+    border: solid 1px;
+}
+.blok{
+    flex-basis: 1100px;
+    background-color: #fe6969;
+    flex-shrink: 0;
+    
+}
+.our-feature{
+    height: 100vh;
+    background-color: #fee39c;
+    position: relative;
+}
+.feature-bg, .feature-content{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    padding-left: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.feature-content{
+    align-content: space-between;
+}
+.feature-content h3{
+    width: 60%;
+    font-size: 32px;
+}
+.feature-content p{
+    font-size: 35px;
+    width: 40%;
+}
+.feature-content img{
+    flex-grow: 1;
+}
+.more{
+    height: 100vh;
+    display: flex;
+}
+.more-left{
+    background-image: url("img/pictures/4th-section-img.png");
+    flex-basis: 500px;
+    height: 100%;
+    flex-grow: 1;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.more-right{
+    background-color: #23536d;
+    position: relative;
+    /* width: 100%; */
+    flex-basis: 1000px;
+    flex-grow: 2;
+    height: 100%;
+    
+}
+.more-bg, .more-content{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-wrap: wrap;
+      
+}
+.more-bg{
+    
+    position: relative;
+    align-content: flex-start;
+}
+.more-bg h2{
+    padding-left: 100px;
+}
+.more-content{
+    color: white;
+    text-align: right;
+    width: 100%;
+    align-content: flex-start;
+}
+.more-content h3{
+    width: 100%;
+    font-size: 32px;
+}
+.more-content p{
+    width: 100%;
+    font-size: 28px;
+}
+.more-content img{
+    flex-grow: 1;
+    align-self: center;
+   
+}
+.wave{
+    background-image: url("img/pictures/4th-section-bg.svg");
+    height: 300px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+@media(max-width:430px){
+    .menu{
+        flex-direction: row;
+        height: 90px;
+        width: 100%;
+        gap: 10px;
+    }
+    .header{
+        flex-direction: column;
+        
+    }
+    .header-left, .header-right{
+        width: 100%;
+        height: 430px;
+    }
+    .header-right h1{
+        font-size: 70px;
+    }
+    .art{
+        display: inline-block;
+    }
+    .header-buttons{
+        gap: 10px 15px;
+        padding: 10px;
+    }
+    .about-bg{
+        padding-left: 50px;
+    }
+    .bg-title{
+        font-size: 45px;
+    }
+    .about-content{
+        padding-left: 0;
+        flex-direction: column;
+    }
+    .content-left{
+        justify-content: center;
+    }
+    .content-right{
+        flex-direction: row;
+    }
+    .box1, .box2, .box3{
+        margin: auto;
+        flex-basis: 29%;
+    }
+    .feature-bg{
+        padding-left: 50px;
+    }
+    .feature-content{
+        padding-left: 0;
+    }
+    .feature-content h3, .feature-content p{
+        width: 100%;
+    }
+    .feature-content p{
+        font-size: 23px;
+    }
+    .feature-content img{
+        width: 100%;
+    }
+    .more{
+        flex-direction: column;
+        height: 100%;
+    }
+    .more-bg h2{
+        padding-left: 50px;
+    }
+    .more-content p{
+        font-size: 14px;
+    }
+    .more-right{
+        flex-basis: 430px;
+    }
+    .wave{
+        height: 0;
+    }
+}
+.portfolio-title{
+    background-color: #fe6969;
+    padding: 50px 0;
+    text-align: right;
+    color: white;
+    font-size: 32px;
+}
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.gallery-item{
+    width: 50%;
+    flex-grow: 1;
+    opacity: 0.6;
+    transition: 1s;
+}
+.item6{
+    order: -4;
+}
+.item7{
+    order: -3;
+}
+.item5{
+    order: -2;
+}
+.item3{
+    order: -1;
+}
+.item1{
+    order: 3;
+}
+.item2{
+    order: 2;
+}
+.gallery-item:hover{
+    opacity: 1;
+
+}
+.form{
+    height: 100vh;
+    display: flex;
+
+}
+.form-left{
+    height: 100%;
+    background: url("img/pictures/form-left.png") center/cover no-repeat;
+    flex: 1 5 300px;
+}
+.form-middle{
+    background-color: #23536d;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    flex: 3 1 auto;
+}
+.form-middle h3{
+    font-size: 48px;
+    text-align: right;
+    padding: 20px 0;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 10px;    
+}
+label{
+    width: 100%;
+    font-size: 26px;
+    padding: 10px;
+}
+input{
+    width: 100%;
+    padding: 5px;
+}
+input[type=checkbox]{
+    width: 50px;
+    height: 50px;
+}
+select{
+    width: 100%;
+    padding: 5px;
+}
+button{
+    background-color: black;
+    color: white;
+    padding: 15px 50px;
+    margin: auto;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: black;
+    display: block;
+}
+.form-right{
+    height: 100%;
+    background: url("img/pictures/form-right.png") center/cover no-repeat;
+    flex: 1 5 300px;
+}
+
+
+
+
